@@ -174,7 +174,7 @@ const onSubmit = async (data: z.infer<typeof signUpSchema>) => {
                 disabled={isSubmitting || isCheckingUsername}
                 onClick={form.handleSubmit(onSubmit)}
               >
-                {isSubmitting ? (<><Loader2 className="mr-2 h-4 w-4 animate-spin" /> Creating account...</>) : ("Create account")}
+                {isSubmitting ? ((<><Loader2 className="mr-2 h-4 w-4 animate-spin" /> Creating account...</>)) : ("Create account")}
               </Button>
             </div>
           </Form>
@@ -193,4 +193,3 @@ const onSubmit = async (data: z.infer<typeof signUpSchema>) => {
 }
 
 export default page
-

@@ -92,6 +92,7 @@ const VerifyAccount = () => {
                 className="w-full"
                 onClick={form.handleSubmit(onSubmit)}
               >
+                Verify Account
               </Button>
             </div>
           </Form>
